@@ -1,0 +1,22 @@
+{
+  "title": "Four parks, one afternoon",
+  "tagline": "A Chesapeake Bay POTA rove, as heard across North America",
+  "place": "Maryland",
+  "parks": {
+    "US-1595": {"name": "Sandy Point", "lat": 39.0209, "lon": -76.4071},
+    "US-6383": {"name": "Matapeake", "lat": 38.9563, "lon": -76.3534},
+    "US-1581": {"name": "Jonas Green", "lat": 38.9963, "lon": -76.4841},
+    "US-6388": {"name": "Tawes Garden", "lat": 38.9831, "lon": -76.5053}
+  },
+  "contacts": {
+    "K5SNS": [34.83, -92.22], "W8BB": [43.23, -86.25], "KG7CW": [44.73, -116.08], "KO4LFZ": [36.57, -89.19],
+    "KB9HYY": [38.52, -89.98], "N1XXU": [41.54, -72.81], "W0KEG": [45.06, -92.81]
+  },
+  "legs": [
+    [[-76.4071, 39.0209], [-76.413, 39.012], [-76.400, 39.006], [-76.335, 38.978], [-76.327, 38.972], [-76.338, 38.962], [-76.3534, 38.9563]],
+    [[-76.3534, 38.9563], [-76.338, 38.962], [-76.327, 38.972], [-76.335, 38.978], [-76.400, 39.006], [-76.43, 39.012], [-76.462, 39.008], [-76.478, 39.004], [-76.4841, 38.9963]],
+    [[-76.4841, 38.9963], [-76.489, 38.990], [-76.497, 38.986], [-76.5053, 38.9831]]
+  ],
+  "inset_geojson": "https://raw.githubusercontent.com/frankrowe/maryland-geojson/master/maryland-counties.geojson",
+  "inset_labels": [["Chesapeake Bay", -76.372, 39.045], ["Kent Island", -76.325, 38.925], ["Annapolis", -76.515, 38.962]]
+}
